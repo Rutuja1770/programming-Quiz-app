@@ -1,0 +1,2527 @@
+[
+  {
+    "id": "py_basic_1",
+    "language": "Python",
+    "level": "Basic",
+    "question": "Which keyword is used to define a function in Python?",
+    "options": ["func", "define", "def", "function"],
+    "answer": 2
+  },
+   {
+    "id": "py_basic_2",
+    "language": "Python",
+    "level": "Basic",
+    "question": "Which data type is used to store text in Python?",
+    "options": ["int", "str", "float", "bool"],
+    "answer": 1
+  },
+  {
+    "id": "py_basic_3",
+    "language": "Python",
+    "level": "Basic",
+    "question": "Which symbol is used for comments in Python?",
+    "options": ["//", "#", "/* */", "--"],
+    "answer": 1
+  },
+  {
+    "id": "py_basic_4",
+    "language": "Python",
+    "level": "Basic",
+    "question": "Which function is used to display output in Python?",
+    "options": ["echo()", "display()", "print()", "show()"],
+    "answer": 2
+  },
+  {
+    "id": "py_basic_5",
+    "language": "Python",
+    "level": "Basic",
+    "question": "Which data type is used to store True or False values?",
+    "options": ["int", "bool", "str", "float"],
+    "answer": 1
+  },
+  {
+    "id": "py_basic_6",
+    "language": "Python",
+    "level": "Basic",
+    "question": "Which operator is used for exponentiation in Python?",
+    "options": ["^", "**", "%", "//"],
+    "answer": 1
+  },
+  {
+    "id": "py_basic_7",
+    "language": "Python",
+    "level": "Basic",
+    "question": "Which keyword is used to create a loop in Python?",
+    "options": ["loop", "iterate", "for", "repeat"],
+    "answer": 2
+  },
+  {
+    "id": "py_basic_8",
+    "language": "Python",
+    "level": "Basic",
+    "question": "Which data structure is ordered and changeable?",
+    "options": ["set", "tuple", "list", "dictionary"],
+    "answer": 2
+  },
+  {
+    "id": "py_basic_9",
+    "language": "Python",
+    "level": "Basic",
+    "question": "Which keyword is used for conditional statements?",
+    "options": ["check", "if", "when", "select"],
+    "answer": 1
+  },
+  {
+    "id": "py_basic_10",
+    "language": "Python",
+    "level": "Basic",
+    "question": "Which keyword is used to import modules in Python?",
+    "options": ["include", "using", "import", "require"],
+    "answer": 2
+  },
+  {
+    "id": "py_basic_11",
+    "language": "Python",
+    "level": "Basic",
+    "question": "Which function returns the length of a list?",
+    "options": ["count()", "length()", "size()", "len()"],
+    "answer": 3
+  },
+  {
+    "id": "py_basic_12",
+    "language": "Python",
+    "level": "Basic",
+    "question": "Which data type does not allow duplicate values?",
+    "options": ["list", "tuple", "set", "dictionary"],
+    "answer": 2
+  },
+  {
+    "id": "py_basic_13",
+    "language": "Python",
+    "level": "Basic",
+    "question": "Which method adds an element to a list?",
+    "options": ["insert()", "add()", "append()", "push()"],
+    "answer": 2
+  },
+  {
+    "id": "py_basic_14",
+    "language": "Python",
+    "level": "Basic",
+    "question": "Which keyword is used to handle exceptions?",
+    "options": ["try", "catch", "handle", "error"],
+    "answer": 0
+  },
+  {
+    "id": "py_basic_15",
+    "language": "Python",
+    "level": "Basic",
+    "question": "Which operator is used for floor division?",
+    "options": ["/", "//", "%", "**"],
+    "answer": 1
+  },
+  {
+    "id": "py_basic_16",
+    "language": "Python",
+    "level": "Basic",
+    "question": "Which data structure stores key-value pairs?",
+    "options": ["list", "tuple", "set", "dictionary"],
+    "answer": 3
+  },
+  {
+    "id": "py_basic_17",
+    "language": "Python",
+    "level": "Basic",
+    "question": "Which keyword is used to exit a loop?",
+    "options": ["stop", "break", "exit", "return"],
+    "answer": 1
+  },
+  {
+    "id": "py_basic_18",
+    "language": "Python",
+    "level": "Basic",
+    "question": "Which keyword is used to define a class?",
+    "options": ["object", "define", "class", "struct"],
+    "answer": 2
+  },
+  {
+    "id": "py_basic_19",
+    "language": "Python",
+    "level": "Basic",
+    "question": "Which function converts a string to integer?",
+    "options": ["str()", "float()", "int()", "num()"],
+    "answer": 2
+  },
+  {
+    "id": "py_basic_20",
+    "language": "Python",
+    "level": "Basic",
+    "question": "Which keyword is used to return a value from a function?",
+    "options": ["output", "send", "return", "give"],
+    "answer": 2
+  },
+  {
+    "id": "py_basic_21",
+    "language": "Python",
+    "level": "Basic",
+    "question": "Which keyword is used to create an anonymous function?",
+    "options": ["func", "lambda", "anon", "define"],
+    "answer": 1
+  },
+  {
+    "id": "py_intermediate_1",
+    "language": "Python",
+    "level": "Intermediate",
+    "question": "What does the list method .append(x) do?",
+    "options": ["Add x to the end of the list", "Return index of x", "Remove first occurrence of x", "Sort the list"],
+    "answer": 0
+  },
+{
+    "id": "py_intermediate_2",
+    "language": "Python",
+    "level": "Intermediate",
+    "question": "What does the list method .extend(iterable) do?",
+    "options": ["Adds multiple elements from iterable to the list", "Adds iterable as a single element", "Removes elements", "Sorts the list"],
+    "answer": 0
+  },
+  {
+    "id": "py_intermediate_3",
+    "language": "Python",
+    "level": "Intermediate",
+    "question": "What will len({'a':1,'b':2,'c':3}) return?",
+    "options": ["1", "2", "3", "Error"],
+    "answer": 2
+  },
+  {
+    "id": "py_intermediate_4",
+    "language": "Python",
+    "level": "Intermediate",
+    "question": "Which keyword is used to create a generator?",
+    "options": ["return", "yield", "generate", "produce"],
+    "answer": 1
+  },
+  {
+    "id": "py_intermediate_5",
+    "language": "Python",
+    "level": "Intermediate",
+    "question": "Which function is used to open a file in Python?",
+    "options": ["file()", "open()", "read()", "load()"],
+    "answer": 1
+  },
+  {
+    "id": "py_intermediate_6",
+    "language": "Python",
+    "level": "Intermediate",
+    "question": "Which method removes and returns the last element from a list?",
+    "options": ["remove()", "delete()", "pop()", "clear()"],
+    "answer": 2
+  },
+  {
+    "id": "py_intermediate_7",
+    "language": "Python",
+    "level": "Intermediate",
+    "question": "Which keyword is used to define an exception block?",
+    "options": ["except", "catch", "error", "handle"],
+    "answer": 0
+  },
+  {
+    "id": "py_intermediate_8",
+    "language": "Python",
+    "level": "Intermediate",
+    "question": "What does the sorted() function return?",
+    "options": ["Sorts list in place", "Returns a new sorted list", "Deletes duplicates", "Reverses list"],
+    "answer": 1
+  },
+  {
+    "id": "py_intermediate_9",
+    "language": "Python",
+    "level": "Intermediate",
+    "question": "Which data structure is immutable?",
+    "options": ["list", "dictionary", "set", "tuple"],
+    "answer": 3
+  },
+  {
+    "id": "py_intermediate_10",
+    "language": "Python",
+    "level": "Intermediate",
+    "question": "What will type([]) return?",
+    "options": ["tuple", "list", "dict", "set"],
+    "answer": 1
+  },
+  {
+    "id": "py_intermediate_11",
+    "language": "Python",
+    "level": "Intermediate",
+    "question": "Which module is used for regular expressions?",
+    "options": ["regex", "re", "pyregex", "pattern"],
+    "answer": 1
+  },
+  {
+    "id": "py_intermediate_12",
+    "language": "Python",
+    "level": "Intermediate",
+    "question": "Which keyword is used for inheritance in Python?",
+    "options": ["inherits", "extends", "class", "super"],
+    "answer": 2
+  },
+  {
+    "id": "py_intermediate_13",
+    "language": "Python",
+    "level": "Intermediate",
+    "question": "What does the 'pass' statement do?",
+    "options": ["Stops execution", "Does nothing", "Returns value", "Skips loop"],
+    "answer": 1
+  },
+  {
+    "id": "py_intermediate_14",
+    "language": "Python",
+    "level": "Intermediate",
+    "question": "Which function converts a list into a set?",
+    "options": ["set()", "list()", "tuple()", "dict()"],
+    "answer": 0
+  },
+  {
+    "id": "py_intermediate_15",
+    "language": "Python",
+    "level": "Intermediate",
+    "question": "Which method is used to get dictionary keys?",
+    "options": ["keys()", "values()", "items()", "getkeys()"],
+    "answer": 0
+  },
+  {
+    "id": "py_intermediate_16",
+    "language": "Python",
+    "level": "Intermediate",
+    "question": "Which keyword is used to define an anonymous function?",
+    "options": ["lambda", "def", "anon", "func"],
+    "answer": 0
+  },
+  {
+    "id": "py_intermediate_17",
+    "language": "Python",
+    "level": "Intermediate",
+    "question": "What will range(5) generate?",
+    "options": ["0 to 4", "1 to 5", "0 to 5", "1 to 4"],
+    "answer": 0
+  },
+  {
+    "id": "py_intermediate_18",
+    "language": "Python",
+    "level": "Intermediate",
+    "question": "Which method removes all elements from a list?",
+    "options": ["delete()", "clear()", "remove()", "popall()"],
+    "answer": 1
+  },
+  {
+    "id": "py_intermediate_19",
+    "language": "Python",
+    "level": "Intermediate",
+    "question": "Which function is used to get user input?",
+    "options": ["scan()", "read()", "input()", "get()"],
+    "answer": 2
+  },
+  {
+    "id": "py_intermediate_20",
+    "language": "Python",
+    "level": "Intermediate",
+    "question": "Which built-in function is used to iterate over pairs of lists?",
+    "options": ["map()", "zip()", "pair()", "combine()"],
+    "answer": 1
+  },
+  {
+    "id": "py_intermediate_21",
+    "language": "Python",
+    "level": "Intermediate",
+    "question": "Which keyword is used to raise an exception manually?",
+    "options": ["throw", "raise", "error", "exception"],
+    "answer": 1
+  },
+  {
+    "id": "py_advanced_1",
+    "language": "Python",
+    "level": "Advanced",
+    "question": "Which of the following creates a generator expression?",
+    "options": ["[x for x in range(3)]", "(x for x in range(3))", "{x for x in range(3)}", "list(x for x in range(3))"],
+    "answer": 1
+  },
+{
+    "id": "py_advanced_2",
+    "language": "Python",
+    "level": "Advanced",
+    "question": "What does the @staticmethod decorator do?",
+    "options": ["Defines a method bound to the class", "Defines a method that does not access class or instance data", "Creates a private method", "Creates a generator"],
+    "answer": 1
+  },
+  {
+    "id": "py_advanced_3",
+    "language": "Python",
+    "level": "Advanced",
+    "question": "Which decorator is used to define a class method?",
+    "options": ["@classmethod", "@staticmethod", "@class", "@method"],
+    "answer": 0
+  },
+  {
+    "id": "py_advanced_4",
+    "language": "Python",
+    "level": "Advanced",
+    "question": "What will list(map(lambda x: x*2, [1,2,3])) return?",
+    "options": ["[1,2,3]", "[2,4,6]", "[1,4,9]", "[2,3,4]"],
+    "answer": 1
+  },
+  {
+    "id": "py_advanced_5",
+    "language": "Python",
+    "level": "Advanced",
+    "question": "Which module is used for asynchronous programming?",
+    "options": ["threading", "asyncio", "multiprocessing", "time"],
+    "answer": 1
+  },
+  {
+    "id": "py_advanced_6",
+    "language": "Python",
+    "level": "Advanced",
+    "question": "What does the 'with' statement ensure when working with files?",
+    "options": ["File is opened faster", "File is automatically closed", "File is encrypted", "File is cached"],
+    "answer": 1
+  },
+  {
+    "id": "py_advanced_7",
+    "language": "Python",
+    "level": "Advanced",
+    "question": "What does __init__ method represent?",
+    "options": ["Destructor", "Constructor", "Iterator", "Generator"],
+    "answer": 1
+  },
+  {
+    "id": "py_advanced_8",
+    "language": "Python",
+    "level": "Advanced",
+    "question": "Which function is used to get attributes of an object?",
+    "options": ["getattr()", "setattr()", "hasattr()", "delattr()"],
+    "answer": 0
+  },
+  {
+    "id": "py_advanced_9",
+    "language": "Python",
+    "level": "Advanced",
+    "question": "Which method is called when an object is printed?",
+    "options": ["__repr__", "__print__", "__str__", "__display__"],
+    "answer": 2
+  },
+  {
+    "id": "py_advanced_10",
+    "language": "Python",
+    "level": "Advanced",
+    "question": "What does the 'yield' keyword do?",
+    "options": ["Stops function", "Returns generator value", "Throws exception", "Deletes variable"],
+    "answer": 1
+  },
+  {
+    "id": "py_advanced_11",
+    "language": "Python",
+    "level": "Advanced",
+    "question": "Which module provides support for multi-threading?",
+    "options": ["thread", "threading", "parallel", "multi"],
+    "answer": 1
+  },
+  {
+    "id": "py_advanced_12",
+    "language": "Python",
+    "level": "Advanced",
+    "question": "What does the 'global' keyword do?",
+    "options": ["Creates global variable", "Access global variable inside function", "Deletes variable", "Imports module"],
+    "answer": 1
+  },
+  {
+    "id": "py_advanced_13",
+    "language": "Python",
+    "level": "Advanced",
+    "question": "Which method is used to override operator behavior?",
+    "options": ["Method overloading", "Operator overloading", "Function overriding", "Dynamic binding"],
+    "answer": 1
+  },
+  {
+    "id": "py_advanced_14",
+    "language": "Python",
+    "level": "Advanced",
+    "question": "What will isinstance(5, int) return?",
+    "options": ["True", "False", "None", "Error"],
+    "answer": 0
+  },
+  {
+    "id": "py_advanced_15",
+    "language": "Python",
+    "level": "Advanced",
+    "question": "Which built-in function returns an iterator?",
+    "options": ["next()", "iter()", "loop()", "range()"],
+    "answer": 1
+  },
+  {
+    "id": "py_advanced_16",
+    "language": "Python",
+    "level": "Advanced",
+    "question": "What does the 'nonlocal' keyword do?",
+    "options": ["Access global variables", "Access variables from outer function scope", "Create local variable", "Delete variable"],
+    "answer": 1
+  },
+  {
+    "id": "py_advanced_17",
+    "language": "Python",
+    "level": "Advanced",
+    "question": "Which function is used to evaluate a string as Python code?",
+    "options": ["run()", "eval()", "execute()", "compile()"],
+    "answer": 1
+  },
+  {
+    "id": "py_advanced_18",
+    "language": "Python",
+    "level": "Advanced",
+    "question": "What does functools.reduce() do?",
+    "options": ["Reduces list to single value", "Sorts list", "Removes duplicates", "Filters elements"],
+    "answer": 0
+  },
+  {
+    "id": "py_advanced_19",
+    "language": "Python",
+    "level": "Advanced",
+    "question": "Which method checks if an object has an attribute?",
+    "options": ["getattr()", "hasattr()", "setattr()", "delattr()"],
+    "answer": 1
+  },
+  {
+    "id": "py_advanced_20",
+    "language": "Python",
+    "level": "Advanced",
+    "question": "What does __repr__() mainly provide?",
+    "options": ["User readable string", "Official object representation", "Memory location", "Class name"],
+    "answer": 1
+  },
+  {
+    "id": "py_advanced_21",
+    "language": "Python",
+    "level": "Advanced",
+    "question": "Which module is commonly used for functional programming tools?",
+    "options": ["functools", "itertools", "functional", "lambda"],
+    "answer": 0
+  },
+
+  {
+    "id": "java_basic_1",
+    "language": "Java",
+    "level": "Basic",
+    "question": "Which keyword is used to define a class in Java?",
+    "options": ["struct", "class", "module", "def"],
+    "answer": 1
+  },
+  {
+  "id": "java_basic_2",
+  "language": "Java",
+  "level": "Basic",
+  "question": "Which keyword is used to create an object in Java?",
+  "options": ["create", "new", "object", "init"],
+  "answer": 1
+  },
+  {
+  "id": "java_basic_3",
+  "language": "Java",
+  "level": "Basic",
+  "question": "Which data type is used to store true or false?",
+  "options": ["int", "boolean", "char", "double"],
+  "answer": 1
+  },
+  {
+  "id": "java_basic_4",
+  "language": "Java",
+  "level": "Basic",
+  "question": "Which symbol is used for single line comments in Java?",
+  "options": ["#", "//", "<!-- -->", "**"],
+  "answer": 1
+  },
+  {
+  "id": "java_basic_5",
+  "language": "Java",
+  "level": "Basic",
+  "question": "Which method prints output in Java?",
+  "options": ["print()", "console.log()", "System.out.println()", "echo()"],
+  "answer": 2
+  },
+  {
+  "id": "java_basic_6",
+  "language": "Java",
+  "level": "Basic",
+  "question": "Which data type is used for decimal numbers?",
+  "options": ["int", "float", "char", "boolean"],
+  "answer": 1
+  },
+  {
+  "id": "java_basic_7",
+  "language": "Java",
+  "level": "Basic",
+  "question": "Which keyword is used for inheritance?",
+  "options": ["implements", "extends", "inherits", "instanceof"],
+  "answer": 1
+  },
+  {
+  "id": "java_basic_8",
+  "language": "Java",
+  "level": "Basic",
+  "question": "Which loop is guaranteed to execute at least once?",
+  "options": ["for", "while", "do-while", "foreach"],
+  "answer": 2
+  },
+  {
+  "id": "java_basic_9",
+  "language": "Java",
+  "level": "Basic",
+  "question": "Which keyword is used to stop a loop?",
+  "options": ["exit", "stop", "break", "end"],
+  "answer": 2
+  },
+  {
+  "id": "java_basic_10",
+  "language": "Java",
+  "level": "Basic",
+  "question": "Which operator is used for comparison?",
+  "options": ["=", "==", ":=", "!="],
+  "answer": 1
+  },
+  {
+  "id": "java_basic_11",
+  "language": "Java",
+  "level": "Basic",
+  "question": "Which keyword defines a constant variable?",
+  "options": ["static", "const", "final", "fixed"],
+  "answer": 2
+  },
+  {
+  "id": "java_basic_12",
+  "language": "Java",
+  "level": "Basic",
+  "question": "Which data type stores a single character?",
+  "options": ["char", "string", "text", "letter"],
+  "answer": 0
+  },
+  {
+  "id": "java_basic_13",
+  "language": "Java",
+  "level": "Basic",
+  "question": "Which keyword is used to import packages?",
+  "options": ["include", "import", "package", "require"],
+  "answer": 1
+  },
+  {
+  "id": "java_basic_14",
+  "language": "Java",
+  "level": "Basic",
+  "question": "Which keyword is used to define a method?",
+  "options": ["function", "method", "void", "def"],
+  "answer": 2
+  },
+  {
+  "id": "java_basic_15",
+  "language": "Java",
+  "level": "Basic",
+  "question": "Which keyword refers to the current object?",
+  "options": ["self", "current", "this", "object"],
+  "answer": 2
+  },
+  {
+  "id": "java_basic_16",
+  "language": "Java",
+  "level": "Basic",
+  "question": "Which operator is used for logical AND?",
+  "options": ["&", "&&", "|", "||"],
+  "answer": 1
+  },
+  {
+  "id": "java_basic_17",
+  "language": "Java",
+  "level": "Basic",
+  "question": "Which keyword is used to handle exceptions?",
+  "options": ["handle", "catch", "try", "throw"],
+  "answer": 2
+  },
+  {
+  "id": "java_basic_18",
+  "language": "Java",
+  "level": "Basic",
+  "question": "Which block follows try in exception handling?",
+  "options": ["catch", "throw", "error", "handle"],
+  "answer": 0
+  },
+  {
+  "id": "java_basic_19",
+  "language": "Java",
+  "level": "Basic",
+  "question": "Which operator is used for addition?",
+  "options": ["+", "-", "*", "/"],
+  "answer": 0
+  },
+  {
+  "id": "java_basic_20",
+  "language": "Java",
+  "level": "Basic",
+  "question": "Which data type stores whole numbers?",
+  "options": ["float", "int", "boolean", "char"],
+  "answer": 1
+  },
+  {
+  "id": "java_basic_21",
+  "language": "Java",
+  "level": "Basic",
+  "question": "Which keyword is used to create a package?",
+  "options": ["module", "package", "import", "namespace"],
+  "answer": 1
+  },
+
+  {
+    "id": "java_intermediate_1",
+    "language": "Java",
+    "level": "Intermediate",
+    "question": "Which method is the entry point for a Java application?",
+    "options": ["start()", "main()", "run()", "init()"],
+    "answer": 1
+  },
+
+  {
+    "id": "java_advanced_1",
+    "language": "Java",
+    "level": "Advanced",
+    "question": "Which feature allows Java to support run-time polymorphism?",
+    "options": ["Method overloading", "Method overriding", "Static methods", "Final methods"],
+    "answer": 1
+  },
+  {
+  "id": "java_intermediate_2",
+  "language": "Java",
+  "level": "Intermediate",
+  "question": "Which keyword is used to inherit a class?",
+  "options": ["extends", "implements", "inherits", "instanceof"],
+  "answer": 0
+  },
+  {
+  "id": "java_intermediate_3",
+  "language": "Java",
+  "level": "Intermediate",
+  "question": "Which keyword is used to implement an interface?",
+  "options": ["extends", "implements", "interface", "abstract"],
+  "answer": 1
+  },
+  {
+  "id": "java_intermediate_4",
+  "language": "Java",
+  "level": "Intermediate",
+  "question": "Which collection does not allow duplicate values?",
+  "options": ["List", "ArrayList", "Set", "Vector"],
+  "answer": 2
+  },
+  {
+  "id": "java_intermediate_5",
+  "language": "Java",
+  "level": "Intermediate",
+  "question": "Which class is used for dynamic arrays?",
+  "options": ["Array", "Vector", "ArrayList", "Stack"],
+  "answer": 2
+  },
+  {
+  "id": "java_intermediate_6",
+  "language": "Java",
+  "level": "Intermediate",
+  "question": "Which keyword is used to define an abstract class?",
+  "options": ["interface", "abstract", "virtual", "base"],
+  "answer": 1
+  },
+  {
+  "id": "java_intermediate_7",
+  "language": "Java",
+  "level": "Intermediate",
+  "question": "Which collection stores key-value pairs?",
+  "options": ["Set", "Map", "List", "Queue"],
+  "answer": 1
+  },
+  {
+  "id": "java_intermediate_8",
+  "language": "Java",
+  "level": "Intermediate",
+  "question": "Which method removes an element from ArrayList?",
+  "options": ["delete()", "remove()", "pop()", "clearOne()"],
+  "answer": 1
+  },
+  {
+  "id": "java_intermediate_9",
+  "language": "Java",
+  "level": "Intermediate",
+  "question": "Which keyword prevents inheritance?",
+  "options": ["static", "private", "final", "sealed"],
+  "answer": 2
+  },
+  {
+  "id": "java_intermediate_10",
+  "language": "Java",
+  "level": "Intermediate",
+  "question": "Which keyword is used for multi-threading?",
+  "options": ["thread", "Runnable", "process", "parallel"],
+  "answer": 1
+  },
+  {
+  "id": "java_intermediate_11",
+  "language": "Java",
+  "level": "Intermediate",
+  "question": "Which method starts a thread?",
+  "options": ["run()", "start()", "execute()", "init()"],
+  "answer": 1
+  },
+  {
+  "id": "java_intermediate_12",
+  "language": "Java",
+  "level": "Intermediate",
+  "question": "Which block always executes in exception handling?",
+  "options": ["catch", "finally", "throw", "try"],
+  "answer": 1
+  },
+  {
+  "id": "java_intermediate_13",
+  "language": "Java",
+  "level": "Intermediate",
+  "question": "Which interface is used to sort collections?",
+  "options": ["Comparable", "Serializable", "Cloneable", "Iterable"],
+  "answer": 0
+  },
+  {
+  "id": "java_intermediate_14",
+  "language": "Java",
+  "level": "Intermediate",
+  "question": "Which class is used for string manipulation?",
+  "options": ["StringBuilder", "Text", "CharArray", "Word"],
+  "answer": 0
+  },
+  {
+  "id": "java_intermediate_15",
+  "language": "Java",
+  "level": "Intermediate",
+  "question": "Which method compares two strings?",
+  "options": ["compare()", "equals()", "check()", "same()"],
+  "answer": 1
+  },
+  {
+  "id": "java_intermediate_16",
+  "language": "Java",
+  "level": "Intermediate",
+  "question": "Which interface represents a sequence of characters?",
+  "options": ["CharSequence", "Sequence", "Stringable", "Text"],
+  "answer": 0
+  },
+  {
+  "id": "java_intermediate_17",
+  "language": "Java",
+  "level": "Intermediate",
+  "question": "Which keyword is used for synchronization?",
+  "options": ["sync", "synchronized", "threadsafe", "lock"],
+  "answer": 1
+  },
+  {
+  "id": "java_intermediate_18",
+  "language": "Java",
+  "level": "Intermediate",
+  "question": "Which interface provides iterator functionality?",
+  "options": ["Iterable", "Iterator", "Enumerator", "Loopable"],
+  "answer": 1
+  },
+  {
+  "id": "java_intermediate_19",
+  "language": "Java",
+  "level": "Intermediate",
+  "question": "Which method checks if a list contains an element?",
+  "options": ["has()", "check()", "contains()", "exists()"],
+  "answer": 2
+  },
+  {
+  "id": "java_intermediate_20",
+  "language": "Java",
+  "level": "Intermediate",
+  "question": "Which class handles date and time in modern Java?",
+  "options": ["Date", "Calendar", "LocalDate", "Time"],
+  "answer": 2
+  },
+  {
+  "id": "java_intermediate_21",
+  "language": "Java",
+  "level": "Intermediate",
+  "question": "Which keyword allows a method to be overridden?",
+  "options": ["override", "@Override", "virtual", "replace"],
+  "answer": 1
+  },
+  {
+  "id": "java_advanced_2",
+  "language": "Java",
+  "level": "Advanced",
+  "question": "Which feature allows multiple implementations of a method?",
+  "options": ["Polymorphism", "Encapsulation", "Abstraction", "Inheritance"],
+  "answer": 0
+  },
+  {
+  "id": "java_advanced_3",
+  "language": "Java",
+  "level": "Advanced",
+  "question": "Which keyword prevents a class from being extended?",
+  "options": ["private", "static", "final", "sealed"],
+  "answer": 2
+  },
+  {
+  "id": "java_advanced_4",
+  "language": "Java",
+  "level": "Advanced",
+  "question": "Which package contains the Java Collection Framework?",
+  "options": ["java.util", "java.collection", "java.data", "java.list"],
+  "answer": 0
+  },
+  {
+  "id": "java_advanced_5",
+  "language": "Java",
+  "level": "Advanced",
+  "question": "Which method is used to clone an object?",
+  "options": ["copy()", "clone()", "duplicate()", "replicate()"],
+  "answer": 1
+  },
+  {
+  "id": "java_advanced_6",
+  "language": "Java",
+  "level": "Advanced",
+  "question": "Which concept hides implementation details?",
+  "options": ["Inheritance", "Encapsulation", "Abstraction", "Polymorphism"],
+  "answer": 2
+  },
+  {
+  "id": "java_advanced_7",
+  "language": "Java",
+  "level": "Advanced",
+  "question": "Which JVM component executes bytecode?",
+  "options": ["Compiler", "ClassLoader", "Interpreter", "Executor"],
+  "answer": 2
+  },
+  {
+  "id": "java_advanced_8",
+  "language": "Java",
+  "level": "Advanced",
+  "question": "Which memory area stores class metadata?",
+  "options": ["Heap", "Stack", "Method Area", "Cache"],
+  "answer": 2
+  },
+  {
+  "id": "java_advanced_9",
+  "language": "Java",
+  "level": "Advanced",
+  "question": "Which feature improves performance by compiling bytecode at runtime?",
+  "options": ["JVM", "JIT Compiler", "Garbage Collector", "Interpreter"],
+  "answer": 1
+  },
+  {
+  "id": "java_advanced_10",
+  "language": "Java",
+  "level": "Advanced",
+  "question": "Which interface allows objects to be serialized?",
+  "options": ["Serializable", "Cloneable", "Persistable", "Writable"],
+  "answer": 0
+  },
+  {
+  "id": "java_advanced_11",
+  "language": "Java",
+  "level": "Advanced",
+  "question": "Which class handles concurrent collections?",
+  "options": ["Collections", "ConcurrentHashMap", "HashMap", "Vector"],
+  "answer": 1
+  },
+  {
+  "id": "java_advanced_12",
+  "language": "Java",
+  "level": "Advanced",
+  "question": "Which class loads classes dynamically?",
+  "options": ["Loader", "ClassLoader", "RuntimeLoader", "DynamicLoader"],
+  "answer": 1
+  },
+  {
+  "id": "java_advanced_13",
+  "language": "Java",
+  "level": "Advanced",
+  "question": "Which concept allows a class to have multiple methods with same name?",
+  "options": ["Overloading", "Overriding", "Inheritance", "Binding"],
+  "answer": 0
+  },
+  {
+  "id": "java_advanced_14",
+  "language": "Java",
+  "level": "Advanced",
+  "question": "Which keyword restricts access within package?",
+  "options": ["protected", "private", "default", "public"],
+  "answer": 2
+  },
+  {
+  "id": "java_advanced_15",
+  "language": "Java",
+  "level": "Advanced",
+  "question": "Which API provides stream processing?",
+  "options": ["java.stream", "java.util.stream", "java.io.stream", "java.data.stream"],
+  "answer": 1
+  },
+  {
+  "id": "java_advanced_16",
+  "language": "Java",
+  "level": "Advanced",
+  "question": "Which method is used in streams to transform elements?",
+  "options": ["filter()", "map()", "reduce()", "collect()"],
+  "answer": 1
+  },
+  {
+  "id": "java_advanced_17",
+  "language": "Java",
+  "level": "Advanced",
+  "question": "Which stream operation returns a single value?",
+  "options": ["map()", "filter()", "reduce()", "sorted()"],
+  "answer": 2
+  },
+  {
+  "id": "java_advanced_18",
+  "language": "Java",
+  "level": "Advanced",
+  "question": "Which type of polymorphism occurs at compile time?",
+  "options": ["Method overriding", "Method overloading", "Runtime polymorphism", "Dynamic binding"],
+  "answer": 1
+  },
+  {
+  "id": "java_advanced_19",
+  "language": "Java",
+  "level": "Advanced",
+  "question": "Which garbage collection method removes unused objects?",
+  "options": ["free()", "delete()", "gc()", "collect()"],
+  "answer": 2
+  },
+  {
+  "id": "java_advanced_20",
+  "language": "Java",
+  "level": "Advanced",
+  "question": "Which design pattern restricts object creation to one instance?",
+  "options": ["Factory", "Singleton", "Builder", "Observer"],
+  "answer": 1
+  },
+  {
+  "id": "java_advanced_21",
+  "language": "Java",
+  "level": "Advanced",
+  "question": "Which feature allows functional programming in Java?",
+  "options": ["Lambda Expressions", "Interfaces", "Classes", "Threads"],
+  "answer": 0
+  },
+
+  {
+    "id": "c_basic_1",
+    "language": "C",
+    "level": "Basic",
+    "question": "Which header file is required for printf()?",
+    "options": ["<stdlib.h>", "<stdio.h>", "<string.h>", "<math.h>"],
+    "answer": 1
+  },
+  {
+"id": "c_basic_2",
+"language": "C",
+"level": "Basic",
+"question": "Which function is used to read input from the user?",
+"options": ["scanf()", "input()", "read()", "get()"],
+"answer": 0
+},
+{
+"id": "c_basic_3",
+"language": "C",
+"level": "Basic",
+"question": "Which symbol is used for single-line comments in C?",
+"options": ["//", "#", "<!-- -->", "**"],
+"answer": 0
+},
+{
+"id": "c_basic_4",
+"language": "C",
+"level": "Basic",
+"question": "Which keyword is used to define a constant?",
+"options": ["const", "final", "static", "define"],
+"answer": 0
+},
+{
+"id": "c_basic_5",
+"language": "C",
+"level": "Basic",
+"question": "Which data type stores integer values?",
+"options": ["int", "float", "char", "double"],
+"answer": 0
+},
+{
+"id": "c_basic_6",
+"language": "C",
+"level": "Basic",
+"question": "Which loop executes at least once?",
+"options": ["for", "while", "do-while", "foreach"],
+"answer": 2
+},
+{
+"id": "c_basic_7",
+"language": "C",
+"level": "Basic",
+"question": "Which operator is used to get the address of a variable?",
+"options": ["*", "&", "%", "#"],
+"answer": 1
+},
+{
+"id": "c_basic_8",
+"language": "C",
+"level": "Basic",
+"question": "Which keyword ends a switch case?",
+"options": ["exit", "break", "stop", "end"],
+"answer": 1
+},
+{
+"id": "c_basic_9",
+"language": "C",
+"level": "Basic",
+"question": "Which operator is used for logical AND?",
+"options": ["&&", "&", "||", "!"],
+"answer": 0
+},
+{
+"id": "c_basic_10",
+"language": "C",
+"level": "Basic",
+"question": "Which keyword is used to return a value from a function?",
+"options": ["send", "return", "exit", "give"],
+"answer": 1
+},
+{
+"id": "c_basic_11",
+"language": "C",
+"level": "Basic",
+"question": "Which data type stores a single character?",
+"options": ["char", "string", "letter", "text"],
+"answer": 0
+},
+{
+"id": "c_basic_12",
+"language": "C",
+"level": "Basic",
+"question": "Which header file is used for mathematical functions?",
+"options": ["<math.h>", "<stdlib.h>", "<stdio.h>", "<string.h>"],
+"answer": 0
+},
+{
+"id": "c_basic_13",
+"language": "C",
+"level": "Basic",
+"question": "Which operator is used for multiplication?",
+"options": ["*", "x", "#", "%"],
+"answer": 0
+},
+{
+"id": "c_basic_14",
+"language": "C",
+"level": "Basic",
+"question": "Which keyword is used to define a function?",
+"options": ["function", "define", "void", "method"],
+"answer": 2
+},
+{
+"id": "c_basic_15",
+"language": "C",
+"level": "Basic",
+"question": "Which function ends program execution?",
+"options": ["exit()", "stop()", "break()", "end()"],
+"answer": 0
+},
+{
+"id": "c_basic_16",
+"language": "C",
+"level": "Basic",
+"question": "Which keyword is used to declare a variable?",
+"options": ["var", "int", "let", "new"],
+"answer": 1
+},
+{
+"id": "c_basic_17",
+"language": "C",
+"level": "Basic",
+"question": "Which operator is used for division?",
+"options": ["/", "%", "*", "+"],
+"answer": 0
+},
+{
+"id": "c_basic_18",
+"language": "C",
+"level": "Basic",
+"question": "Which keyword defines a structure?",
+"options": ["class", "struct", "object", "record"],
+"answer": 1
+},
+{
+"id": "c_basic_19",
+"language": "C",
+"level": "Basic",
+"question": "Which keyword is used for conditional statements?",
+"options": ["if", "when", "case", "select"],
+"answer": 0
+},
+{
+"id": "c_basic_20",
+"language": "C",
+"level": "Basic",
+"question": "Which symbol ends a statement in C?",
+"options": [".", ";", ":", ","],
+"answer": 1
+},
+{
+"id": "c_basic_21",
+"language": "C",
+"level": "Basic",
+"question": "Which operator increments a variable by 1?",
+"options": ["++", "+=", "--", "=="],
+"answer": 0
+},
+  {
+    "id": "c_intermediate_1",
+    "language": "C",
+    "level": "Intermediate",
+    "question": "What is the correct way to declare a pointer to an int?",
+    "options": ["int *p;", "pointer p;", "int p*;", "p: int*;"],
+    "answer": 0
+  },
+  {
+"id": "c_intermediate_2",
+"language": "C",
+"level": "Intermediate",
+"question": "Which operator is used to access the value pointed by a pointer?",
+"options": ["*", "&", "%", "#"],
+"answer": 0
+},
+{
+"id": "c_intermediate_3",
+"language": "C",
+"level": "Intermediate",
+"question": "Which keyword is used to define a structure?",
+"options": ["struct", "class", "record", "object"],
+"answer": 0
+},
+{
+"id": "c_intermediate_4",
+"language": "C",
+"level": "Intermediate",
+"question": "Which function allocates memory dynamically?",
+"options": ["malloc()", "alloc()", "create()", "memory()"],
+"answer": 0
+},
+{
+"id": "c_intermediate_5",
+"language": "C",
+"level": "Intermediate",
+"question": "Which function releases dynamically allocated memory?",
+"options": ["delete()", "remove()", "free()", "clear()"],
+"answer": 2
+},
+{
+"id": "c_intermediate_6",
+"language": "C",
+"level": "Intermediate",
+"question": "Which header file defines malloc()?",
+"options": ["<stdio.h>", "<stdlib.h>", "<math.h>", "<string.h>"],
+"answer": 1
+},
+{
+"id": "c_intermediate_7",
+"language": "C",
+"level": "Intermediate",
+"question": "Which keyword is used to prevent variable modification?",
+"options": ["static", "final", "const", "fixed"],
+"answer": 2
+},
+{
+"id": "c_intermediate_8",
+"language": "C",
+"level": "Intermediate",
+"question": "Which function copies one string to another?",
+"options": ["strcpy()", "copy()", "strcat()", "move()"],
+"answer": 0
+},
+{
+"id": "c_intermediate_9",
+"language": "C",
+"level": "Intermediate",
+"question": "Which function concatenates two strings?",
+"options": ["strcat()", "strjoin()", "stradd()", "combine()"],
+"answer": 0
+},
+{
+"id": "c_intermediate_10",
+"language": "C",
+"level": "Intermediate",
+"question": "Which keyword keeps variable value between function calls?",
+"options": ["static", "const", "volatile", "extern"],
+"answer": 0
+},
+{
+"id": "c_intermediate_11",
+"language": "C",
+"level": "Intermediate",
+"question": "Which operator accesses structure members via pointer?",
+"options": ["->", ".", "::", ":"],
+"answer": 0
+},
+{
+"id": "c_intermediate_12",
+"language": "C",
+"level": "Intermediate",
+"question": "Which keyword declares a global variable accessible across files?",
+"options": ["static", "extern", "public", "global"],
+"answer": 1
+},
+{
+"id": "c_intermediate_13",
+"language": "C",
+"level": "Intermediate",
+"question": "Which function finds string length?",
+"options": ["strlen()", "length()", "count()", "size()"],
+"answer": 0
+},
+{
+"id": "c_intermediate_14",
+"language": "C",
+"level": "Intermediate",
+"question": "Which operator compares equality?",
+"options": ["=", "==", "===", "!="],
+"answer": 1
+},
+{
+"id": "c_intermediate_15",
+"language": "C",
+"level": "Intermediate",
+"question": "Which keyword declares enumeration?",
+"options": ["enum", "struct", "define", "list"],
+"answer": 0
+},
+{
+"id": "c_intermediate_16",
+"language": "C",
+"level": "Intermediate",
+"question": "Which function reads a string?",
+"options": ["gets()", "scan()", "read()", "input()"],
+"answer": 0
+},
+{
+"id": "c_intermediate_17",
+"language": "C",
+"level": "Intermediate",
+"question": "Which keyword defines a macro?",
+"options": ["#define", "#macro", "#const", "#set"],
+"answer": 0
+},
+{
+"id": "c_intermediate_18",
+"language": "C",
+"level": "Intermediate",
+"question": "Which operator gives remainder?",
+"options": ["%", "/", "*", "+"],
+"answer": 0
+},
+{
+"id": "c_intermediate_19",
+"language": "C",
+"level": "Intermediate",
+"question": "Which loop is best for known iterations?",
+"options": ["while", "for", "do-while", "loop"],
+"answer": 1
+},
+{
+"id": "c_intermediate_20",
+"language": "C",
+"level": "Intermediate",
+"question": "Which operator checks logical OR?",
+"options": ["||", "|", "&", "&&"],
+"answer": 0
+},
+{
+"id": "c_intermediate_21",
+"language": "C",
+"level": "Intermediate",
+"question": "Which keyword prevents compiler optimization?",
+"options": ["volatile", "static", "extern", "register"],
+"answer": 0
+},
+  {
+    "id": "c_advanced_1",
+    "language": "C",
+    "level": "Advanced",
+    "question": "Which of these is undefined behavior in C?",
+    "options": ["Dereferencing NULL pointer", "Using malloc()", "Declaring a variable", "Assigning values"],
+    "answer": 0
+  },
+  {
+"id": "c_advanced_2",
+"language": "C",
+"level": "Advanced",
+"question": "Which function reallocates memory?",
+"options": ["malloc()", "calloc()", "realloc()", "alloc()"],
+"answer": 2
+},
+{
+"id": "c_advanced_3",
+"language": "C",
+"level": "Advanced",
+"question": "Which function allocates memory for multiple elements?",
+"options": ["calloc()", "malloc()", "alloc()", "create()"],
+"answer": 0
+},
+{
+"id": "c_advanced_4",
+"language": "C",
+"level": "Advanced",
+"question": "Which concept allows function calls within functions?",
+"options": ["recursion", "iteration", "looping", "branching"],
+"answer": 0
+},
+{
+"id": "c_advanced_5",
+"language": "C",
+"level": "Advanced",
+"question": "Which memory area stores local variables?",
+"options": ["heap", "stack", "data segment", "code segment"],
+"answer": 1
+},
+{
+"id": "c_advanced_6",
+"language": "C",
+"level": "Advanced",
+"question": "Which memory area stores dynamically allocated memory?",
+"options": ["stack", "heap", "register", "cache"],
+"answer": 1
+},
+{
+"id": "c_advanced_7",
+"language": "C",
+"level": "Advanced",
+"question": "Which operator accesses structure members?",
+"options": [".", "->", "::", ":"],
+"answer": 0
+},
+{
+"id": "c_advanced_8",
+"language": "C",
+"level": "Advanced",
+"question": "Which keyword forces variable storage in register?",
+"options": ["register", "static", "volatile", "extern"],
+"answer": 0
+},
+{
+"id": "c_advanced_9",
+"language": "C",
+"level": "Advanced",
+"question": "Which header defines NULL?",
+"options": ["<stdio.h>", "<stddef.h>", "<stdlib.h>", "<string.h>"],
+"answer": 1
+},
+{
+"id": "c_advanced_10",
+"language": "C",
+"level": "Advanced",
+"question": "Which function compares two strings?",
+"options": ["strcmp()", "strmatch()", "strcomp()", "compare()"],
+"answer": 0
+},
+{
+"id": "c_advanced_11",
+"language": "C",
+"level": "Advanced",
+"question": "Which function copies memory blocks?",
+"options": ["memcpy()", "memmove()", "memset()", "memcopy()"],
+"answer": 0
+},
+{
+"id": "c_advanced_12",
+"language": "C",
+"level": "Advanced",
+"question": "Which function fills memory with a value?",
+"options": ["memset()", "memcpy()", "memfill()", "memwrite()"],
+"answer": 0
+},
+{
+"id": "c_advanced_13",
+"language": "C",
+"level": "Advanced",
+"question": "Which operator has highest precedence?",
+"options": ["()", "*", "+", "="],
+"answer": 0
+},
+{
+"id": "c_advanced_14",
+"language": "C",
+"level": "Advanced",
+"question": "Which keyword allows variable sharing between files?",
+"options": ["extern", "static", "public", "shared"],
+"answer": 0
+},
+{
+"id": "c_advanced_15",
+"language": "C",
+"level": "Advanced",
+"question": "Which concept hides implementation details?",
+"options": ["abstraction", "encapsulation", "inheritance", "polymorphism"],
+"answer": 0
+},
+{
+"id": "c_advanced_16",
+"language": "C",
+"level": "Advanced",
+"question": "Which operator performs bitwise AND?",
+"options": ["&", "&&", "|", "^"],
+"answer": 0
+},
+{
+"id": "c_advanced_17",
+"language": "C",
+"level": "Advanced",
+"question": "Which operator performs bitwise OR?",
+"options": ["|", "||", "&", "^"],
+"answer": 0
+},
+{
+"id": "c_advanced_18",
+"language": "C",
+"level": "Advanced",
+"question": "Which operator performs bitwise XOR?",
+"options": ["^", "&", "|", "~"],
+"answer": 0
+},
+{
+"id": "c_advanced_19",
+"language": "C",
+"level": "Advanced",
+"question": "Which operator performs bitwise NOT?",
+"options": ["~", "!", "&", "^"],
+"answer": 0
+},
+{
+"id": "c_advanced_20",
+"language": "C",
+"level": "Advanced",
+"question": "Which concept allows passing functions as arguments?",
+"options": ["function pointer", "callback", "macro", "template"],
+"answer": 0
+},
+{
+"id": "c_advanced_21",
+"language": "C",
+"level": "Advanced",
+"question": "Which keyword defines inline functions?",
+"options": ["inline", "fast", "direct", "quick"],
+"answer": 0
+},
+  {
+    "id": "cpp_basic_1",
+    "language": "C++",
+    "level": "Basic",
+    "question": "Which operator is used to access members of a class through pointer?",
+    "options": [".", "->", "::", "*."],
+    "answer": 1
+  },
+  {
+"id": "cpp_basic_2",
+"language": "C++",
+"level": "Basic",
+"question": "Which keyword is used to define a class in C++?",
+"options": ["class", "struct", "object", "define"],
+"answer": 0
+},
+{
+"id": "cpp_basic_3",
+"language": "C++",
+"level": "Basic",
+"question": "Which header file is used for input and output in C++?",
+"options": ["<stdio.h>", "<iostream>", "<fstream>", "<conio.h>"],
+"answer": 1
+},
+{
+"id": "cpp_basic_4",
+"language": "C++",
+"level": "Basic",
+"question": "Which object is used for output in C++?",
+"options": ["cin", "cout", "print", "input"],
+"answer": 1
+},
+{
+"id": "cpp_basic_5",
+"language": "C++",
+"level": "Basic",
+"question": "Which operator is used to insert data into output stream?",
+"options": ["<<", ">>", "::", "**"],
+"answer": 0
+},
+{
+"id": "cpp_basic_6",
+"language": "C++",
+"level": "Basic",
+"question": "Which operator extracts data from input stream?",
+"options": [">>", "<<", "::", "**"],
+"answer": 0
+},
+{
+"id": "cpp_basic_7",
+"language": "C++",
+"level": "Basic",
+"question": "Which symbol ends a statement in C++?",
+"options": [".", ";", ":", ","],
+"answer": 1
+},
+{
+"id": "cpp_basic_8",
+"language": "C++",
+"level": "Basic",
+"question": "Which keyword creates an object?",
+"options": ["object", "new", "class", "create"],
+"answer": 1
+},
+{
+"id": "cpp_basic_9",
+"language": "C++",
+"level": "Basic",
+"question": "Which keyword is used to define a constant?",
+"options": ["final", "const", "static", "define"],
+"answer": 1
+},
+{
+"id": "cpp_basic_10",
+"language": "C++",
+"level": "Basic",
+"question": "Which loop runs until condition becomes false?",
+"options": ["for", "while", "if", "switch"],
+"answer": 1
+},
+{
+"id": "cpp_basic_11",
+"language": "C++",
+"level": "Basic",
+"question": "Which data type stores decimal numbers?",
+"options": ["int", "float", "char", "bool"],
+"answer": 1
+},
+{
+"id": "cpp_basic_12",
+"language": "C++",
+"level": "Basic",
+"question": "Which keyword is used for inheritance?",
+"options": ["extends", "inherits", ":", "derive"],
+"answer": 2
+},
+{
+"id": "cpp_basic_13",
+"language": "C++",
+"level": "Basic",
+"question": "Which keyword is used to exit a loop?",
+"options": ["stop", "break", "exit", "end"],
+"answer": 1
+},
+{
+"id": "cpp_basic_14",
+"language": "C++",
+"level": "Basic",
+"question": "Which keyword defines a function that returns nothing?",
+"options": ["null", "void", "empty", "none"],
+"answer": 1
+},
+{
+"id": "cpp_basic_15",
+"language": "C++",
+"level": "Basic",
+"question": "Which operator compares equality?",
+"options": ["=", "==", "!=", ">"],
+"answer": 1
+},
+{
+"id": "cpp_basic_16",
+"language": "C++",
+"level": "Basic",
+"question": "Which data type stores true/false values?",
+"options": ["int", "bool", "char", "float"],
+"answer": 1
+},
+{
+"id": "cpp_basic_17",
+"language": "C++",
+"level": "Basic",
+"question": "Which keyword is used for conditional statements?",
+"options": ["when", "if", "case", "select"],
+"answer": 1
+},
+{
+"id": "cpp_basic_18",
+"language": "C++",
+"level": "Basic",
+"question": "Which keyword defines a structure?",
+"options": ["struct", "class", "object", "record"],
+"answer": 0
+},
+{
+"id": "cpp_basic_19",
+"language": "C++",
+"level": "Basic",
+"question": "Which keyword is used for dynamic memory allocation?",
+"options": ["new", "alloc", "malloc", "create"],
+"answer": 0
+},
+{
+"id": "cpp_basic_20",
+"language": "C++",
+"level": "Basic",
+"question": "Which keyword releases dynamically allocated memory?",
+"options": ["free", "delete", "remove", "clear"],
+"answer": 1
+},
+{
+"id": "cpp_basic_21",
+"language": "C++",
+"level": "Basic",
+"question": "Which keyword defines namespace usage?",
+"options": ["namespace", "using", "include", "import"],
+"answer": 1
+},
+  {
+    "id": "cpp_intermediate_1",
+    "language": "C++",
+    "level": "Intermediate",
+    "question": "Which of the following supports function overloading in C++?",
+    "options": ["Same name, different parameters", "Different name, same parameters", "Same return type only", "Different file only"],
+    "answer": 0
+  },
+  {
+"id": "cpp_intermediate_2",
+"language": "C++",
+"level": "Intermediate",
+"question": "Which feature allows multiple functions with same name?",
+"options": ["Function overloading", "Inheritance", "Encapsulation", "Templates"],
+"answer": 0
+},
+{
+"id": "cpp_intermediate_3",
+"language": "C++",
+"level": "Intermediate",
+"question": "Which concept allows a class to inherit from another?",
+"options": ["Polymorphism", "Inheritance", "Encapsulation", "Abstraction"],
+"answer": 1
+},
+{
+"id": "cpp_intermediate_4",
+"language": "C++",
+"level": "Intermediate",
+"question": "Which keyword is used to prevent inheritance?",
+"options": ["static", "const", "final", "sealed"],
+"answer": 2
+},
+{
+"id": "cpp_intermediate_5",
+"language": "C++",
+"level": "Intermediate",
+"question": "Which function is automatically called when object is created?",
+"options": ["Destructor", "Constructor", "Main", "Init"],
+"answer": 1
+},
+{
+"id": "cpp_intermediate_6",
+"language": "C++",
+"level": "Intermediate",
+"question": "Which function is automatically called when object is destroyed?",
+"options": ["Constructor", "Destructor", "Delete", "Remove"],
+"answer": 1
+},
+{
+"id": "cpp_intermediate_7",
+"language": "C++",
+"level": "Intermediate",
+"question": "Which operator resolves scope?",
+"options": ["::", ".", "->", ":"],
+"answer": 0
+},
+{
+"id": "cpp_intermediate_8",
+"language": "C++",
+"level": "Intermediate",
+"question": "Which concept hides implementation details?",
+"options": ["Encapsulation", "Inheritance", "Polymorphism", "Compilation"],
+"answer": 0
+},
+{
+"id": "cpp_intermediate_9",
+"language": "C++",
+"level": "Intermediate",
+"question": "Which keyword allows access to class members?",
+"options": ["private", "public", "protected", "All of these"],
+"answer": 3
+},
+{
+"id": "cpp_intermediate_10",
+"language": "C++",
+"level": "Intermediate",
+"question": "Which keyword refers to current object?",
+"options": ["self", "this", "object", "current"],
+"answer": 1
+},
+{
+"id": "cpp_intermediate_11",
+"language": "C++",
+"level": "Intermediate",
+"question": "Which concept allows same function with different behavior?",
+"options": ["Polymorphism", "Encapsulation", "Compilation", "Iteration"],
+"answer": 0
+},
+{
+"id": "cpp_intermediate_12",
+"language": "C++",
+"level": "Intermediate",
+"question": "Which feature allows generic programming?",
+"options": ["Templates", "Classes", "Objects", "Loops"],
+"answer": 0
+},
+{
+"id": "cpp_intermediate_13",
+"language": "C++",
+"level": "Intermediate",
+"question": "Which container stores key-value pairs?",
+"options": ["vector", "map", "stack", "queue"],
+"answer": 1
+},
+{
+"id": "cpp_intermediate_14",
+"language": "C++",
+"level": "Intermediate",
+"question": "Which STL container follows LIFO?",
+"options": ["queue", "vector", "stack", "map"],
+"answer": 2
+},
+{
+"id": "cpp_intermediate_15",
+"language": "C++",
+"level": "Intermediate",
+"question": "Which STL container follows FIFO?",
+"options": ["queue", "stack", "vector", "set"],
+"answer": 0
+},
+{
+"id": "cpp_intermediate_16",
+"language": "C++",
+"level": "Intermediate",
+"question": "Which container stores unique elements?",
+"options": ["vector", "set", "stack", "queue"],
+"answer": 1
+},
+{
+"id": "cpp_intermediate_17",
+"language": "C++",
+"level": "Intermediate",
+"question": "Which keyword declares inline functions?",
+"options": ["inline", "fast", "quick", "direct"],
+"answer": 0
+},
+{
+"id": "cpp_intermediate_18",
+"language": "C++",
+"level": "Intermediate",
+"question": "Which function returns size of vector?",
+"options": ["length()", "count()", "size()", "total()"],
+"answer": 2
+},
+{
+"id": "cpp_intermediate_19",
+"language": "C++",
+"level": "Intermediate",
+"question": "Which function adds element to vector?",
+"options": ["push()", "add()", "insert()", "push_back()"],
+"answer": 3
+},
+{
+"id": "cpp_intermediate_20",
+"language": "C++",
+"level": "Intermediate",
+"question": "Which keyword stops loop execution?",
+"options": ["stop", "exit", "break", "halt"],
+"answer": 2
+},
+{
+"id": "cpp_intermediate_21",
+"language": "C++",
+"level": "Intermediate",
+"question": "Which keyword skips current loop iteration?",
+"options": ["continue", "break", "skip", "pass"],
+"answer": 0
+},
+  {
+    "id": "cpp_advanced_1",
+    "language": "C++",
+    "level": "Advanced",
+    "question": "What is RAII in C++?",
+    "options": ["Resource Allocation Is Initialization", "Random Access Inheritance Interface", "Run-time Allocation of Instances", "Reference and Index Initialization"],
+    "answer": 0
+  },
+  {
+"id": "cpp_advanced_2",
+"language": "C++",
+"level": "Advanced",
+"question": "Which concept allows dynamic method dispatch?",
+"options": ["Inheritance", "Virtual functions", "Encapsulation", "Templates"],
+"answer": 1
+},
+{
+"id": "cpp_advanced_3",
+"language": "C++",
+"level": "Advanced",
+"question": "Which keyword declares virtual function?",
+"options": ["virtual", "dynamic", "override", "abstract"],
+"answer": 0
+},
+{
+"id": "cpp_advanced_4",
+"language": "C++",
+"level": "Advanced",
+"question": "Which keyword overrides virtual function?",
+"options": ["override", "virtual", "base", "extends"],
+"answer": 0
+},
+{
+"id": "cpp_advanced_5",
+"language": "C++",
+"level": "Advanced",
+"question": "Which keyword prevents overriding?",
+"options": ["final", "static", "const", "sealed"],
+"answer": 0
+},
+{
+"id": "cpp_advanced_6",
+"language": "C++",
+"level": "Advanced",
+"question": "Which feature automatically manages object lifetime?",
+"options": ["RAII", "GC", "Manual Memory", "Templates"],
+"answer": 0
+},
+{
+"id": "cpp_advanced_7",
+"language": "C++",
+"level": "Advanced",
+"question": "Which library provides smart pointers?",
+"options": ["<memory>", "<vector>", "<algorithm>", "<map>"],
+"answer": 0
+},
+{
+"id": "cpp_advanced_8",
+"language": "C++",
+"level": "Advanced",
+"question": "Which smart pointer allows multiple ownership?",
+"options": ["unique_ptr", "shared_ptr", "auto_ptr", "weak_ptr"],
+"answer": 1
+},
+{
+"id": "cpp_advanced_9",
+"language": "C++",
+"level": "Advanced",
+"question": "Which smart pointer has single ownership?",
+"options": ["shared_ptr", "weak_ptr", "unique_ptr", "auto_ptr"],
+"answer": 2
+},
+{
+"id": "cpp_advanced_10",
+"language": "C++",
+"level": "Advanced",
+"question": "Which keyword enables exception handling?",
+"options": ["try", "catch", "throw", "All of these"],
+"answer": 3
+},
+{
+"id": "cpp_advanced_11",
+"language": "C++",
+"level": "Advanced",
+"question": "Which keyword throws exception?",
+"options": ["throw", "catch", "raise", "error"],
+"answer": 0
+},
+{
+"id": "cpp_advanced_12",
+"language": "C++",
+"level": "Advanced",
+"question": "Which keyword catches exception?",
+"options": ["handle", "catch", "grab", "receive"],
+"answer": 1
+},
+{
+"id": "cpp_advanced_13",
+"language": "C++",
+"level": "Advanced",
+"question": "Which STL algorithm sorts elements?",
+"options": ["arrange()", "sort()", "order()", "sort_array()"],
+"answer": 1
+},
+{
+"id": "cpp_advanced_14",
+"language": "C++",
+"level": "Advanced",
+"question": "Which function returns iterator to beginning?",
+"options": ["begin()", "start()", "first()", "top()"],
+"answer": 0
+},
+{
+"id": "cpp_advanced_15",
+"language": "C++",
+"level": "Advanced",
+"question": "Which function returns iterator to end?",
+"options": ["stop()", "end()", "finish()", "last()"],
+"answer": 1
+},
+{
+"id": "cpp_advanced_16",
+"language": "C++",
+"level": "Advanced",
+"question": "Which concept allows compile-time polymorphism?",
+"options": ["Function overloading", "Inheritance", "Virtual functions", "Encapsulation"],
+"answer": 0
+},
+{
+"id": "cpp_advanced_17",
+"language": "C++",
+"level": "Advanced",
+"question": "Which keyword disables copying of object?",
+"options": ["delete", "remove", "final", "private"],
+"answer": 0
+},
+{
+"id": "cpp_advanced_18",
+"language": "C++",
+"level": "Advanced",
+"question": "Which feature allows move semantics?",
+"options": ["Move constructor", "Copy constructor", "Destructor", "Operator overloading"],
+"answer": 0
+},
+{
+"id": "cpp_advanced_19",
+"language": "C++",
+"level": "Advanced",
+"question": "Which operator allows custom operator behavior?",
+"options": ["operator overloading", "inheritance", "templates", "macros"],
+"answer": 0
+},
+{
+"id": "cpp_advanced_20",
+"language": "C++",
+"level": "Advanced",
+"question": "Which keyword automatically deduces variable type?",
+"options": ["auto", "var", "dynamic", "let"],
+"answer": 0
+},
+{
+"id": "cpp_advanced_21",
+"language": "C++",
+"level": "Advanced",
+"question": "Which feature allows lambda expressions?",
+"options": ["[]", "{}", "()", "<>"],
+"answer": 0
+},
+
+  {
+    "id": "sql_basic_1",
+    "language": "MySQL",
+    "level": "Basic",
+    "question": "Which statement retrieves data from a table?",
+    "options": ["GET", "SELECT", "FETCH", "RETRIEVE"],
+    "answer": 1
+  },
+  {
+    "id": "sql_basic_2",
+    "language": "MySQL",
+    "level": "Basic",
+    "question": "Which clause is used to filter records in MySQL?",
+    "options": ["ORDER BY", "GROUP BY", "WHERE", "HAVING"],
+    "answer": 2
+  },
+  {
+    "id": "sql_basic_3",
+    "language": "MySQL",
+    "level": "Basic",
+    "question": "Which statement is used to insert new data into a table?",
+    "options": ["ADD", "INSERT INTO", "CREATE", "UPDATE"],
+    "answer": 1
+  },
+  {
+    "id": "sql_basic_4",
+    "language": "MySQL",
+    "level": "Basic",
+    "question": "Which statement is used to update existing records?",
+    "options": ["CHANGE", "MODIFY", "UPDATE", "EDIT"],
+    "answer": 2
+  },
+  {
+    "id": "sql_basic_5",
+    "language": "MySQL",
+    "level": "Basic",
+    "question": "Which statement is used to delete records from a table?",
+    "options": ["REMOVE", "DELETE", "DROP", "CLEAR"],
+    "answer": 1
+  },
+  {
+    "id": "sql_basic_6",
+    "language": "MySQL",
+    "level": "Basic",
+    "question": "Which command creates a new table?",
+    "options": ["MAKE TABLE", "NEW TABLE", "CREATE TABLE", "ADD TABLE"],
+    "answer": 2
+  },
+  {
+    "id": "sql_basic_7",
+    "language": "MySQL",
+    "level": "Basic",
+    "question": "Which clause sorts the result set?",
+    "options": ["SORT BY", "ORDER BY", "GROUP BY", "ARRANGE"],
+    "answer": 1
+  },
+  {
+    "id": "sql_basic_8",
+    "language": "MySQL",
+    "level": "Basic",
+    "question": "Which keyword removes duplicate values in a query result?",
+    "options": ["UNIQUE", "DISTINCT", "REMOVE", "FILTER"],
+    "answer": 1
+  },
+  {
+    "id": "sql_basic_9",
+    "language": "MySQL",
+    "level": "Basic",
+    "question": "Which function counts the number of rows?",
+    "options": ["SUM()", "COUNT()", "TOTAL()", "NUMBER()"],
+    "answer": 1
+  },
+  {
+    "id": "sql_basic_10",
+    "language": "MySQL",
+    "level": "Basic",
+    "question": "Which function returns the average value of a column?",
+    "options": ["AVG()", "MEAN()", "MID()", "AVERAGE()"],
+    "answer": 0
+  },
+  {
+    "id": "sql_basic_11",
+    "language": "MySQL",
+    "level": "Basic",
+    "question": "Which function returns the maximum value in a column?",
+    "options": ["TOP()", "MAX()", "HIGH()", "BIG()"],
+    "answer": 1
+  },
+  {
+    "id": "sql_basic_12",
+    "language": "MySQL",
+    "level": "Basic",
+    "question": "Which function returns the minimum value in a column?",
+    "options": ["MIN()", "LOW()", "BOTTOM()", "SMALL()"],
+    "answer": 0
+  },
+  {
+    "id": "sql_basic_13",
+    "language": "MySQL",
+    "level": "Basic",
+    "question": "Which operator is used to search for patterns?",
+    "options": ["MATCH", "LIKE", "SEARCH", "FIND"],
+    "answer": 1
+  },
+  {
+    "id": "sql_basic_14",
+    "language": "MySQL",
+    "level": "Basic",
+    "question": "Which clause groups rows with similar values?",
+    "options": ["GROUP BY", "ORDER BY", "WHERE", "JOIN"],
+    "answer": 0
+  },
+  {
+    "id": "sql_basic_15",
+    "language": "MySQL",
+    "level": "Basic",
+    "question": "Which clause is used with GROUP BY to filter grouped results?",
+    "options": ["WHERE", "FILTER", "HAVING", "ORDER"],
+    "answer": 2
+  },
+  {
+    "id": "sql_basic_16",
+    "language": "MySQL",
+    "level": "Basic",
+    "question": "Which keyword combines rows from two tables?",
+    "options": ["JOIN", "MERGE", "CONNECT", "COMBINE"],
+    "answer": 0
+  },
+  {
+    "id": "sql_basic_17",
+    "language": "MySQL",
+    "level": "Basic",
+    "question": "Which operator checks for NULL values?",
+    "options": ["= NULL", "IS NULL", "NULL()", "CHECK NULL"],
+    "answer": 1
+  },
+  {
+    "id": "sql_basic_18",
+    "language": "MySQL",
+    "level": "Basic",
+    "question": "Which keyword is used to limit the number of returned rows?",
+    "options": ["TOP", "LIMIT", "FETCH", "ROWS"],
+    "answer": 1
+  },
+  {
+    "id": "sql_basic_19",
+    "language": "MySQL",
+    "level": "Basic",
+    "question": "Which command removes a table from the database?",
+    "options": ["DELETE TABLE", "DROP TABLE", "REMOVE TABLE", "CLEAR TABLE"],
+    "answer": 1
+  },
+  {
+    "id": "sql_basic_20",
+    "language": "MySQL",
+    "level": "Basic",
+    "question": "Which command changes the structure of an existing table?",
+    "options": ["ALTER TABLE", "UPDATE TABLE", "CHANGE TABLE", "MODIFY TABLE"],
+    "answer": 0
+  },
+  {
+    "id": "sql_basic_21",
+    "language": "MySQL",
+    "level": "Basic",
+    "question": "Which constraint ensures unique values in a column?",
+    "options": ["PRIMARY KEY", "UNIQUE", "FOREIGN KEY", "CHECK"],
+    "answer": 1
+  },
+  {
+    "id": "sql_intermediate_1",
+    "language": "MySQL",
+    "level": "Intermediate",
+    "question": "Which clause is used to filter records returned by a SELECT?",
+    "options": ["ORDER BY", "GROUP BY", "WHERE", "HAVING"],
+    "answer": 2
+  },
+  {
+    "id": "sql_intermediate_2",
+    "language": "MySQL",
+    "level": "Intermediate",
+    "question": "Which clause groups rows that have the same values?",
+    "options": ["GROUP BY", "ORDER BY", "WHERE", "JOIN"],
+    "answer": 0
+  },
+  {
+    "id": "sql_intermediate_3",
+    "language": "MySQL",
+    "level": "Intermediate",
+    "question": "Which clause is used to filter grouped records?",
+    "options": ["WHERE", "HAVING", "GROUP BY", "ORDER BY"],
+    "answer": 1
+  },
+  {
+    "id": "sql_intermediate_4",
+    "language": "MySQL",
+    "level": "Intermediate",
+    "question": "Which JOIN returns only matching rows from both tables?",
+    "options": ["LEFT JOIN", "RIGHT JOIN", "INNER JOIN", "FULL JOIN"],
+    "answer": 2
+  },
+  {
+    "id": "sql_intermediate_5",
+    "language": "MySQL",
+    "level": "Intermediate",
+    "question": "Which JOIN returns all rows from the left table and matching rows from the right table?",
+    "options": ["LEFT JOIN", "RIGHT JOIN", "INNER JOIN", "CROSS JOIN"],
+    "answer": 0
+  },
+  {
+    "id": "sql_intermediate_6",
+    "language": "MySQL",
+    "level": "Intermediate",
+    "question": "Which JOIN returns all rows from the right table and matching rows from the left table?",
+    "options": ["LEFT JOIN", "RIGHT JOIN", "INNER JOIN", "FULL JOIN"],
+    "answer": 1
+  },
+  {
+    "id": "sql_intermediate_7",
+    "language": "MySQL",
+    "level": "Intermediate",
+    "question": "Which JOIN returns the Cartesian product of two tables?",
+    "options": ["INNER JOIN", "CROSS JOIN", "LEFT JOIN", "RIGHT JOIN"],
+    "answer": 1
+  },
+  {
+    "id": "sql_intermediate_8",
+    "language": "MySQL",
+    "level": "Intermediate",
+    "question": "Which keyword is used to create a view?",
+    "options": ["MAKE VIEW", "CREATE VIEW", "ADD VIEW", "NEW VIEW"],
+    "answer": 1
+  },
+  {
+    "id": "sql_intermediate_9",
+    "language": "MySQL",
+    "level": "Intermediate",
+    "question": "Which keyword deletes a view?",
+    "options": ["DROP VIEW", "DELETE VIEW", "REMOVE VIEW", "CLEAR VIEW"],
+    "answer": 0
+  },
+  {
+    "id": "sql_intermediate_10",
+    "language": "MySQL",
+    "level": "Intermediate",
+    "question": "Which command adds a new column to an existing table?",
+    "options": ["UPDATE TABLE", "ALTER TABLE", "ADD COLUMN", "MODIFY TABLE"],
+    "answer": 1
+  },
+  {
+    "id": "sql_intermediate_11",
+    "language": "MySQL",
+    "level": "Intermediate",
+    "question": "Which keyword is used to remove a column?",
+    "options": ["REMOVE COLUMN", "DROP COLUMN", "DELETE COLUMN", "CLEAR COLUMN"],
+    "answer": 1
+  },
+  {
+    "id": "sql_intermediate_12",
+    "language": "MySQL",
+    "level": "Intermediate",
+    "question": "Which constraint ensures that a column cannot contain NULL values?",
+    "options": ["UNIQUE", "PRIMARY KEY", "NOT NULL", "CHECK"],
+    "answer": 2
+  },
+  {
+    "id": "sql_intermediate_13",
+    "language": "MySQL",
+    "level": "Intermediate",
+    "question": "Which constraint uniquely identifies each row in a table?",
+    "options": ["UNIQUE", "PRIMARY KEY", "FOREIGN KEY", "CHECK"],
+    "answer": 1
+  },
+  {
+    "id": "sql_intermediate_14",
+    "language": "MySQL",
+    "level": "Intermediate",
+    "question": "Which constraint links two tables together?",
+    "options": ["PRIMARY KEY", "UNIQUE", "FOREIGN KEY", "CHECK"],
+    "answer": 2
+  },
+  {
+    "id": "sql_intermediate_15",
+    "language": "MySQL",
+    "level": "Intermediate",
+    "question": "Which keyword is used to combine results from two SELECT statements?",
+    "options": ["JOIN", "MERGE", "UNION", "CONNECT"],
+    "answer": 2
+  },
+  {
+    "id": "sql_intermediate_16",
+    "language": "MySQL",
+    "level": "Intermediate",
+    "question": "Which keyword removes duplicate rows when combining SELECT statements?",
+    "options": ["UNION", "UNION ALL", "MERGE", "JOIN"],
+    "answer": 0
+  },
+  {
+    "id": "sql_intermediate_17",
+    "language": "MySQL",
+    "level": "Intermediate",
+    "question": "Which keyword keeps duplicates when combining SELECT statements?",
+    "options": ["UNION", "UNION ALL", "MERGE", "JOIN"],
+    "answer": 1
+  },
+  {
+    "id": "sql_intermediate_18",
+    "language": "MySQL",
+    "level": "Intermediate",
+    "question": "Which function returns the current date?",
+    "options": ["NOW()", "DATE()", "CURRENT_DATE()", "TODAY()"],
+    "answer": 2
+  },
+  {
+    "id": "sql_intermediate_19",
+    "language": "MySQL",
+    "level": "Intermediate",
+    "question": "Which function returns the current timestamp?",
+    "options": ["NOW()", "CURRENT_TIMESTAMP()", "TIME()", "DATE()"],
+    "answer": 1
+  },
+  {
+    "id": "sql_intermediate_20",
+    "language": "MySQL",
+    "level": "Intermediate",
+    "question": "Which keyword is used to rename a table?",
+    "options": ["RENAME TABLE", "CHANGE TABLE", "ALTER TABLE", "MODIFY TABLE"],
+    "answer": 0
+  },
+  {
+    "id": "sql_intermediate_21",
+    "language": "MySQL",
+    "level": "Intermediate",
+    "question": "Which keyword is used to sort results in descending order?",
+    "options": ["DESC", "DOWN", "REVERSE", "SORT"],
+    "answer": 0
+  },
+  {
+    "id": "sql_advanced_1",
+    "language": "MySQL",
+    "level": "Advanced",
+    "question": "Which join returns rows when there is a match in either table?",
+    "options": ["INNER JOIN", "LEFT JOIN", "RIGHT JOIN", "FULL OUTER JOIN"],
+    "answer": 3
+  },
+  {
+    "id": "sql_advanced_2",
+    "language": "MySQL",
+    "level": "Advanced",
+    "question": "Which MySQL feature is used to improve query performance?",
+    "options": ["Index", "View", "Trigger", "Cursor"],
+    "answer": 0
+  },
+  {
+    "id": "sql_advanced_3",
+    "language": "MySQL",
+    "level": "Advanced",
+    "question": "Which command creates an index on a table?",
+    "options": ["MAKE INDEX", "CREATE INDEX", "ADD INDEX", "BUILD INDEX"],
+    "answer": 1
+  },
+  {
+    "id": "sql_advanced_4",
+    "language": "MySQL",
+    "level": "Advanced",
+    "question": "Which statement is used to remove an index?",
+    "options": ["DELETE INDEX", "DROP INDEX", "REMOVE INDEX", "CLEAR INDEX"],
+    "answer": 1
+  },
+  {
+    "id": "sql_advanced_5",
+    "language": "MySQL",
+    "level": "Advanced",
+    "question": "Which clause is used inside a subquery?",
+    "options": ["SELECT", "INSERT", "DELETE", "UPDATE"],
+    "answer": 0
+  },
+  {
+    "id": "sql_advanced_6",
+    "language": "MySQL",
+    "level": "Advanced",
+    "question": "Which keyword is used to start a transaction?",
+    "options": ["BEGIN", "START TRANSACTION", "INIT", "TRANSACTION"],
+    "answer": 1
+  },
+  {
+    "id": "sql_advanced_7",
+    "language": "MySQL",
+    "level": "Advanced",
+    "question": "Which command saves changes in a transaction?",
+    "options": ["SAVE", "COMMIT", "STORE", "APPLY"],
+    "answer": 1
+  },
+  {
+    "id": "sql_advanced_8",
+    "language": "MySQL",
+    "level": "Advanced",
+    "question": "Which command undoes changes in a transaction?",
+    "options": ["ROLLBACK", "UNDO", "RESET", "CLEAR"],
+    "answer": 0
+  },
+  {
+    "id": "sql_advanced_9",
+    "language": "MySQL",
+    "level": "Advanced",
+    "question": "Which object automatically executes when a table event occurs?",
+    "options": ["Procedure", "Trigger", "View", "Function"],
+    "answer": 1
+  },
+  {
+    "id": "sql_advanced_10",
+    "language": "MySQL",
+    "level": "Advanced",
+    "question": "Which object stores a reusable SQL query?",
+    "options": ["Trigger", "View", "Index", "Cursor"],
+    "answer": 1
+  },
+  {
+    "id": "sql_advanced_11",
+    "language": "MySQL",
+    "level": "Advanced",
+    "question": "Which keyword creates a stored procedure?",
+    "options": ["CREATE PROCEDURE", "NEW PROCEDURE", "MAKE PROCEDURE", "ADD PROCEDURE"],
+    "answer": 0
+  },
+  {
+    "id": "sql_advanced_12",
+    "language": "MySQL",
+    "level": "Advanced",
+    "question": "Which command executes a stored procedure?",
+    "options": ["RUN", "EXECUTE", "CALL", "START"],
+    "answer": 2
+  },
+  {
+    "id": "sql_advanced_13",
+    "language": "MySQL",
+    "level": "Advanced",
+    "question": "Which normalization level removes transitive dependency?",
+    "options": ["1NF", "2NF", "3NF", "BCNF"],
+    "answer": 2
+  },
+  {
+    "id": "sql_advanced_14",
+    "language": "MySQL",
+    "level": "Advanced",
+    "question": "Which normalization level removes partial dependency?",
+    "options": ["1NF", "2NF", "3NF", "4NF"],
+    "answer": 1
+  },
+  {
+    "id": "sql_advanced_15",
+    "language": "MySQL",
+    "level": "Advanced",
+    "question": "Which constraint ensures referential integrity?",
+    "options": ["PRIMARY KEY", "FOREIGN KEY", "UNIQUE", "CHECK"],
+    "answer": 1
+  },
+  {
+    "id": "sql_advanced_16",
+    "language": "MySQL",
+    "level": "Advanced",
+    "question": "Which keyword defines a temporary table?",
+    "options": ["TEMP TABLE", "CREATE TEMPORARY TABLE", "MAKE TEMP TABLE", "NEW TEMP TABLE"],
+    "answer": 1
+  },
+  {
+    "id": "sql_advanced_17",
+    "language": "MySQL",
+    "level": "Advanced",
+    "question": "Which clause limits rows returned in MySQL?",
+    "options": ["LIMIT", "TOP", "FETCH", "ROWNUM"],
+    "answer": 0
+  },
+  {
+    "id": "sql_advanced_18",
+    "language": "MySQL",
+    "level": "Advanced",
+    "question": "Which function returns the number of characters in a string?",
+    "options": ["COUNT()", "SIZE()", "LENGTH()", "CHARCOUNT()"],
+    "answer": 2
+  },
+  {
+    "id": "sql_advanced_19",
+    "language": "MySQL",
+    "level": "Advanced",
+    "question": "Which keyword is used to rank rows in MySQL window functions?",
+    "options": ["RANK()", "ORDER()", "POSITION()", "LEVEL()"],
+    "answer": 0
+  },
+  {
+    "id": "sql_advanced_20",
+    "language": "MySQL",
+    "level": "Advanced",
+    "question": "Which clause defines a window function partition?",
+    "options": ["PARTITION BY", "GROUP BY", "ORDER BY", "WINDOW BY"],
+    "answer": 0
+  },
+  {
+    "id": "sql_advanced_21",
+    "language": "MySQL",
+    "level": "Advanced",
+    "question": "Which function returns the current timestamp in MySQL?",
+    "options": ["NOW()", "CURRENT_TIMESTAMP()", "TIME()", "DATE()"],
+    "answer": 1
+  }
+]

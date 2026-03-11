@@ -1,0 +1,23 @@
+/* static/style.css */
+/* Simple custom styles to complement Bootstrap */
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.card-title, h1, h2 {
+  letter-spacing: 0.2px;
+}
+
+.question-block {
+  padding: 0.5rem 0;
+  border-bottom: 1px dashed #e9ecef;
+}
+
+.question-block:last-child {
+  border-bottom: none;
+}
+
+.list-group-item {
+  margin-bottom: 0.5rem;
+}
